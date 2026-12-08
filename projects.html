@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Sanlier Mahaguay</title>
+  <meta name="description" content="Selected projects by Sanlier Mahaguay: fleet maintenance, study scheduling, community reporting, crop disease detection, and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("theme");
+        document.documentElement.setAttribute("data-theme", stored === "minimal" || stored === "motion" ? stored : "brutal");
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "brutal");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="index.html" aria-label="Sanlier Mahaguay — home">S</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="stack.html">Stack</a></li>
+          <li><a class="nav-link" href="projects.html" aria-current="page">Projects</a></li>
+          <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a class="btn" href="https://github.com/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="currentColor">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+            </svg>
+            GitHub
+          </a>
+          <a class="btn btn-hire" href="contact.html">
+            Hire me
+            <span class="badge">OPEN</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="theme-switch" role="radiogroup" aria-label="Theme" data-theme-switch>
+        <button class="theme-switch-option" type="button" role="radio" data-theme-option="brutal" aria-checked="true" tabindex="0">Bold</button>
+        <button class="theme-switch-option" type="button" role="radio" data-theme-option="minimal" aria-checked="false" tabindex="-1">Minimal</button>
+        <button class="theme-switch-option" type="button" role="radio" data-theme-option="motion" aria-checked="false" tabindex="-1">Motion</button>
+      </div>
+
+      <button class="theme-cycle" type="button" data-theme-cycle aria-label="Change theme, current: Bold">
+        <svg class="theme-cycle-icon theme-cycle-icon--brutal" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+          <rect x="2.75" y="2.75" width="10.5" height="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        <svg class="theme-cycle-icon theme-cycle-icon--minimal" viewBox="0 0 16 16" aria-hidden="true" focusable="false" hidden>
+          <circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        <svg class="theme-cycle-icon theme-cycle-icon--motion" viewBox="0 0 16 16" aria-hidden="true" focusable="false" hidden>
+          <path d="M8 2 L13.5 8 L8 14 L2.5 8 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="theme-cycle-label">Bold</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page">
+      <div class="container">
+        <div class="page-head">
+          <svg class="shape shape--tr" width="46" height="46" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <path d="M50 0 L58 30 L88 15 L70 42 L100 50 L70 58 L88 85 L58 70 L50 100 L42 70 L12 85 L30 58 L0 50 L30 42 L12 15 L42 30 Z" stroke-width="4" stroke-linejoin="round"/>
+          </svg>
+
+          <p class="breadcrumb"><a href="index.html">Home</a> / Projects</p>
+          <h1>Projects</h1>
+          <p class="page-desc">A few things I've built recently — class projects, freelance work, and weekend experiments.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects by category">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-thumb">Screenshot: FleetCare dashboard</div>
+            <div class="project-body">
+              <h2>FleetCare</h2>
+              <p>A maintenance tracker for small delivery fleets: service logs, reminders, and cost reports in one dashboard.</p>
+              <div class="project-tags">
+                <span class="tag">Laravel</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Tailwind</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn--blue" href="#" aria-label="FleetCare live demo (placeholder)">Live demo</a>
+                <a class="btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="FleetCare source on GitHub (placeholder)">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-thumb">Screenshot: StudySync calendar</div>
+            <div class="project-body">
+              <h2>StudySync</h2>
+              <p>A study-group scheduler that finds overlapping free slots, sends reminders, and keeps shared group notes.</p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn--blue" href="#" aria-label="StudySync live demo (placeholder)">Live demo</a>
+                <a class="btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="StudySync source on GitHub (placeholder)">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="mobile web">
+            <div class="project-thumb">Screenshot: Bantay Bayan report</div>
+            <div class="project-body">
+              <h2>Bantay Bayan</h2>
+              <p>A mobile app for reporting barangay issues with photo evidence, location pins, and status updates.</p>
+              <div class="project-tags">
+                <span class="tag">React Native</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn--blue" href="#" aria-label="Bantay Bayan live demo (placeholder)">Live demo</a>
+                <a class="btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="Bantay Bayan source on GitHub (placeholder)">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <div class="project-thumb">Screenshot: CropSense scanner</div>
+            <div class="project-body">
+              <h2>CropSense</h2>
+              <p>A leaf-disease classifier that helps rice farmers spot problems early using a phone camera.</p>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">TensorFlow</span>
+                <span class="tag">Flask</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn--blue" href="#" aria-label="CropSense live demo (placeholder)">Live demo</a>
+                <a class="btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="CropSense source on GitHub (placeholder)">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-thumb">Screenshot: Juice Cart header</div>
+            <div class="project-body">
+              <h2>Juice Cart</h2>
+              <p>A neobrutalist e-commerce header strip with a working cart drawer, built as a reusable component.</p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Tailwind</span>
+                <span class="tag">Vite</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn--blue" href="#" aria-label="Juice Cart live demo (placeholder)">Live demo</a>
+                <a class="btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="Juice Cart source on GitHub (placeholder)">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="mobile">
+            <div class="project-thumb">Screenshot: Jeepney Go map</div>
+            <div class="project-body">
+              <h2>Jeepney Go</h2>
+              <p>A route and ETA companion for commuters, with offline-friendly stops and rough fare estimates.</p>
+              <div class="project-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Leaflet</span>
+                <span class="tag">PWA</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn--blue" href="#" aria-label="Jeepney Go live demo (placeholder)">Live demo</a>
+                <a class="btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="Jeepney Go source on GitHub (placeholder)">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Sanlier Mahaguay. Built from scratch, not a template.</p>
+      <div class="footer-side">
+        <div class="socials">
+          <a class="icon-btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub profile">
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="currentColor">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+            </svg>
+          </a>
+          <a class="icon-btn" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+            </svg>
+          </a>
+          <a class="icon-btn" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+              <path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/>
+            </svg>
+          </a>
+        </div>
+        <button class="top-btn" id="back-to-top" type="button">Back to top &uarr;</button>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

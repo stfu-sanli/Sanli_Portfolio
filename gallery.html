@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — Sanlier Mahaguay</title>
+  <meta name="description" content="Photos of Sanlier Mahaguay: campus demo days, hackathons, capstone build nights, and a few quiet moments in Mindoro.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("theme");
+        document.documentElement.setAttribute("data-theme", stored === "minimal" || stored === "motion" ? stored : "brutal");
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "brutal");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="index.html" aria-label="Sanlier Mahaguay — home">S</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="stack.html">Stack</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a class="btn" href="https://github.com/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="currentColor">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+            </svg>
+            GitHub
+          </a>
+          <a class="btn btn-hire" href="contact.html">
+            Hire me
+            <span class="badge">OPEN</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="theme-switch" role="radiogroup" aria-label="Theme" data-theme-switch>
+        <button class="theme-switch-option" type="button" role="radio" data-theme-option="brutal" aria-checked="true" tabindex="0">Bold</button>
+        <button class="theme-switch-option" type="button" role="radio" data-theme-option="minimal" aria-checked="false" tabindex="-1">Minimal</button>
+        <button class="theme-switch-option" type="button" role="radio" data-theme-option="motion" aria-checked="false" tabindex="-1">Motion</button>
+      </div>
+
+      <button class="theme-cycle" type="button" data-theme-cycle aria-label="Change theme, current: Bold">
+        <svg class="theme-cycle-icon theme-cycle-icon--brutal" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+          <rect x="2.75" y="2.75" width="10.5" height="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        <svg class="theme-cycle-icon theme-cycle-icon--minimal" viewBox="0 0 16 16" aria-hidden="true" focusable="false" hidden>
+          <circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        <svg class="theme-cycle-icon theme-cycle-icon--motion" viewBox="0 0 16 16" aria-hidden="true" focusable="false" hidden>
+          <path d="M8 2 L13.5 8 L8 14 L2.5 8 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="theme-cycle-label">Bold</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page">
+      <div class="container">
+        <div class="page-head">
+          <svg class="shape shape--tr" width="48" height="48" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <path d="M50 2 L61 35 L96 36 L68 57 L79 92 L50 71 L21 92 L32 57 L4 36 L39 35 Z" stroke-width="4" stroke-linejoin="round"/>
+          </svg>
+
+          <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
+          <h1>[Pictures]</h1>
+          <p class="page-desc">A few frames from campus life, build nights, and side quests. Click any photo to view it larger.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" data-title="Campus demo day" data-caption="Demo day — pitching FleetCare to the panel, 2025">
+            <span class="gallery-slot"><img class="gallery-photo" src="images/pic1.jpg" alt="Photo 1" loading="lazy"></span>
+            <span class="gallery-caption">Demo day, 2025</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-title="Capstone build night" data-caption="Capstone build night — three monitors, two energy drinks, one deadline">
+            <span class="gallery-slot"><img class="gallery-photo" src="images/pic2.jpg" alt="Photo 2" loading="lazy"></span>
+            <span class="gallery-caption">Capstone build night</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-title="Mindoro sunset" data-caption="The view from the campus field after a long week of debugging">
+            <span class="gallery-slot"><img class="gallery-photo" src="images/pic3.jpg" alt="Photo 3" loading="lazy"></span>
+            <span class="gallery-caption">Mindoro sunset</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-title="Local hackathon" data-caption="Local hackathon — 24 hours, a borrowed laptop, and a working prototype">
+            <span class="gallery-slot"><img class="gallery-photo" src="images/pic4.jpg" alt="Photo 4" loading="lazy"></span>
+            <span class="gallery-caption">Hackathon weekend</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-title="Whiteboard before code" data-caption="Whiteboard before code — how every project actually starts">
+            <span class="gallery-slot"><img class="gallery-photo" src="images/pic5.jpg" alt="Photo 5" loading="lazy"></span>
+            <span class="gallery-caption">Whiteboard session</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-title="Desk setup" data-caption="Desk setup, final form — until the next upgrade">
+            <span class="gallery-slot"><img class="gallery-photo" src="images/pic6.jpg" alt="Photo 6" loading="lazy"></span>
+            <span class="gallery-caption">Desk setup</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-panel">
+        <div class="lightbox-head">
+          <h2 id="lightbox-title">Photo</h2>
+          <button class="lightbox-close" type="button" aria-label="Close photo">&#10005;</button>
+        </div>
+        <div class="lightbox-photo" id="lightbox-photo">Your photo here</div>
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Sanlier Mahaguay. Built from scratch, not a template.</p>
+      <div class="footer-side">
+        <div class="socials">
+          <a class="icon-btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub profile">
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="currentColor">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+            </svg>
+          </a>
+          <a class="icon-btn" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+            </svg>
+          </a>
+          <a class="icon-btn" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+              <path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/>
+            </svg>
+          </a>
+        </div>
+        <button class="top-btn" id="back-to-top" type="button">Back to top &uarr;</button>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
